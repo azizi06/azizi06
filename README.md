@@ -26,6 +26,6 @@ Volunteer at Secours populaire français. It taught me teamwork and listening.
 - Email: azizi062004@gmail.com
 - LinkedIn: https://www.linkedin.com/in/mohammed-abdelaziz-azizi/
 
-![azizi06's Stats](https://github-readme-stats.vercel.app/api?username=azizi06&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
+![azizi06's Stats](https://github-stats-extended.vercel.app/api?username=azizi06&theme=tokyonight&show_icons=true&hide_border=true&count_private=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=azizi06&layout=compact&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=azizi06&layout=compact&theme=tokyonight&hide_border=true)
