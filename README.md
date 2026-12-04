@@ -17,8 +17,8 @@ Machine learning and linear algebra
 
 ## 🚀 Featured projects
 - **[Trading Alerts](https://github.com/azizi06/tradingalertsapp)**: Mobile app that sends real-time push notifications when a market price hits a threshold set by the user. `Dart` `Flutter` `Firebase`
-- **[SocketChat](https://www.kaggle.com/code/azizimo/predicting-airline-satisfaction)**: A multi-client TCP chat server whose client states are handled with the State design pattern and thread-safe collections. `Java` `Sockets`
-- **[Predicting Airline Satisfaction]()**:  Predicting Airline Satisfaction from tabular data
+- **[SocketChat](https://github.com/azizi06/SocketChat)**: A multi-client TCP chat server whose client states are handled with the State design pattern and thread-safe collections. `Java` `Sockets`
+- **[Predicting Airline Satisfaction](https://www.kaggle.com/code/azizimo/predicting-airline-satisfaction)**:  Predicting Airline Satisfaction from tabular data
 ## 🤝 Beyond code
 Volunteer at Secours populaire français. It taught me teamwork and listening.
 
