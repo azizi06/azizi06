@@ -5,8 +5,8 @@
 
 Here are some ideas to get you started:
 -->
-- 🌱 I’m currently exploring **machine learning**, **linear algebra**
-    and **modern C++**
+- 🌱 I’m currently exploring **machine learning**and **linear algebra**
+
 - 💬 Ask me about any thing
 - 📫 How to reach me: azizi062004@gmail.com
 - LinkedIn https://www.linkedin.com/in/mohammed-abdelaziz-azizi/
